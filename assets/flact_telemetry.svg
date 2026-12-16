@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-label="FLACT measured telemetry on a 45W RTX 4060 Laptop 8 GB + 32 GB DDR5">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161b22" stroke-width="1"/>
+    </pattern>
+    <pattern id="hatchMuted" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#1b2129"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#30363d" stroke-width="2"/>
+    </pattern>
+    <pattern id="hatchEmber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#ff5a26"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ff7a4d" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Seamless GitHub Dark background -->
+  <rect width="1200" height="304" fill="#0d1117"/>
+  <!-- Subtle architectural drafting grid inside active plate -->
+  <rect x="24" y="42" width="1152" height="222" fill="url(#grid)"/>
+
+  <!-- Header bar -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4">
+    <rect x="24" y="17" width="7" height="7" fill="#ff5a26"/>
+    <text x="40" y="24" fill="#ff5a26" font-weight="700">FLAGSHIP RUNTIME // FLACT v0.1.0</text>
+    <text x="1176" y="24" fill="#8b949e" text-anchor="end">BASELINE: 45W RTX 4060 LAPTOP 8 GB · 32 GB DDR5 · NVME</text>
+  </g>
+
+  <!-- Top & bottom CAD border lines with corner crosshairs -->
+  <line x1="24" y1="42" x2="1176" y2="42" stroke="#30363d" stroke-width="1"/>
+  <line x1="24" y1="264" x2="1176" y2="264" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Corner + marks -->
+  <g stroke="#8b949e" stroke-width="1">
+    <line x1="20" y1="42" x2="28" y2="42"/><line x1="24" y1="38" x2="24" y2="46"/>
+    <line x1="1172" y1="42" x2="1180" y2="42"/><line x1="1176" y1="38" x2="1176" y2="46"/>
+    <line x1="20" y1="264" x2="28" y2="264"/><line x1="24" y1="260" x2="24" y2="268"/>
+    <line x1="1172" y1="264" x2="1180" y2="264"/><line x1="1176" y1="260" x2="1176" y2="268"/>
+  </g>
+
+  <!-- LEFT PANEL: Decode Throughput Chart -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="72" fill="#e6edf3" font-size="15" font-weight="700" letter-spacing="0.4">Qwen4-35B-A3B Decode Throughput</text>
+    <text x="632" y="72" fill="#ff5a26" font-size="12" font-weight="700" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">2.6x-3.8x vs offload</text>
+    <text x="40" y="90" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">128K context · real 3-step coding agent · same 45W machine</text>
+  </g>
+
+  <!-- Chart guide ticks (x=210 is 0 tok/s, scale = 2.75 px per tok/s -> 120 tok/s = 330px -> x=540) -->
+  <g stroke="#21262d" stroke-width="1" stroke-dasharray="2,3">
+    <line x1="210" y1="106" x2="210" y2="232"/>
+    <line x1="320" y1="106" x2="320" y2="232"/>
+    <line x1="430" y1="106" x2="430" y2="232"/>
+    <line x1="540" y1="106" x2="540" y2="232"/>
+  </g>
+
+  <!-- Bar 1: FLACT 117.5 tok/s -> width = 323.1px (x=210..533) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="196" y="131" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="end">FLACT (Rust+CUDA)</text>
+    <rect x="210" y="114" width="323" height="24" fill="url(#hatchEmber)" stroke="#ff7a4d" stroke-width="1"/>
+    <line x1="533" y1="111" x2="533" y2="141" stroke="#ff5a26" stroke-width="1.5"/>
+    <text x="545" y="131" fill="#e6edf3" font-size="13" font-weight="700">117.5 tok/s</text>
+
+    <!-- Bar 2: llama.cpp ~45 tok/s -> width = 124px (x=210..334) -->
+    <text x="196" y="171" fill="#8b949e" font-size="12" text-anchor="end">CPU-offload (fast)</text>
+    <rect x="210" y="154" width="124" height="24" fill="url(#hatchMuted)" stroke="#30363d" stroke-width="1"/>
+    <text x="346" y="171" fill="#8b949e" font-size="12">~45.0 tok/s</text>
+
+    <!-- Bar 3: Ollama ~31 tok/s -> width = 85px (x=210..295) -->
+    <text x="196" y="211" fill="#8b949e" font-size="12" text-anchor="end">CPU-offload (base)</text>
+    <rect x="210" y="194" width="85" height="24" fill="url(#hatchMuted)" stroke="#30363d" stroke-width="1"/>
+    <text x="307" y="211" fill="#8b949e" font-size="12">~31.0 tok/s</text>
+
+    <!-- Axis baseline & labels -->
+    <line x1="210" y1="232" x2="560" y2="232" stroke="#30363d" stroke-width="1"/>
+    <text x="210" y="248" fill="#6e7681" font-size="10" text-anchor="middle">0</text>
+    <text x="320" y="248" fill="#6e7681" font-size="10" text-anchor="middle">40</text>
+    <text x="430" y="248" fill="#6e7681" font-size="10" text-anchor="middle">80</text>
+    <text x="540" y="248" fill="#6e7681" font-size="10" text-anchor="middle">120 tok/s</text>
+  </g>
+
+  <!-- Main Vertical CAD Divider -->
+  <line x1="654" y1="42" x2="654" y2="264" stroke="#30363d" stroke-width="1"/>
+  <g stroke="#ff5a26" stroke-width="1">
+    <line x1="650" y1="42" x2="658" y2="42"/><line x1="654" y1="38" x2="654" y2="46"/>
+    <line x1="650" y1="264" x2="658" y2="264"/><line x1="654" y1="260" x2="654" y2="268"/>
+  </g>
+
+  <!-- RIGHT PANEL: 2x2 Architectural Spec Matrix -->
+  <!-- Inner cross lines -->
+  <line x1="674" y1="153" x2="1156" y2="153" stroke="#21262d" stroke-width="1"/>
+  <line x1="915" y1="58" x2="915" y2="248" stroke="#21262d" stroke-width="1"/>
+  <g stroke="#8b949e" stroke-width="1">
+    <line x1="910" y1="153" x2="920" y2="153"/>
+    <line x1="915" y1="148" x2="915" y2="158"/>
+  </g>
+
+  <!-- Cell 1: Prefill & Prefix Cache -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="682" y="76" fill="#8b949e" font-size="10.5" letter-spacing="1.1">PREFILL &amp; AGENT CACHE</text>
+    <text x="682" y="114" fill="#e6edf3" font-size="30" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">1,473<tspan fill="#ff5a26" font-size="15" font-weight="600" dx="6">tok/s</tspan></text>
+    <text x="682" y="136" fill="#8b949e" font-size="11">99.7% multi-step KV prefix hit</text>
+
+    <!-- Cell 2: 128K Recall -->
+    <text x="938" y="76" fill="#8b949e" font-size="10.5" letter-spacing="1.1">LONG-CONTEXT RECALL</text>
+    <text x="938" y="114" fill="#e6edf3" font-size="30" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">100%<tspan fill="#ff5a26" font-size="15" font-weight="600" dx="6">EXACT</tspan></text>
+    <text x="938" y="136" fill="#8b949e" font-size="11">K8V4 NIAH passed 16K to 118K</text>
+
+    <!-- Cell 3: 320B 3-Tier -->
+    <text x="682" y="182" fill="#8b949e" font-size="10.5" letter-spacing="1.1">320B GLM-5.3 RESIDENCY</text>
+    <text x="682" y="220" fill="#e6edf3" font-size="30" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">0 B<tspan fill="#ff5a26" font-size="15" font-weight="600" dx="6">OS SWAP</tspan></text>
+    <text x="682" y="242" fill="#8b949e" font-size="11">VRAM || DDR5 || O_DIRECT NVMe</text>
+
+    <!-- Cell 4: Zero Dependencies -->
+    <text x="938" y="182" fill="#8b949e" font-size="10.5" letter-spacing="1.1">DEPENDENCY FOOTPRINT</text>
+    <text x="938" y="220" fill="#e6edf3" font-size="30" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">0<tspan fill="#ff5a26" font-size="15" font-weight="600" dx="6">CRATES</tspan></text>
+    <text x="938" y="242" fill="#8b949e" font-size="11">92.7K Rust std + 28.6K CUDA LOC</text>
+  </g>
+
+  <!-- Bottom Dimension Footer -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.3">
+    <line x1="24" y1="286" x2="338" y2="286" stroke="#21262d" stroke-width="1"/>
+    <polygon points="24,286 31,283 31,289" fill="#ff5a26"/>
+    <text x="600" y="290" fill="#8b949e" text-anchor="middle">MIT LICENSE  ·  PREBUILT SM_89 TARBALLS  ·  LINUX &amp; MACOS CI VERIFIED</text>
+    <line x1="862" y1="286" x2="1176" y2="286" stroke="#21262d" stroke-width="1"/>
+    <polygon points="1176,286 1169,283 1169,289" fill="#ff5a26"/>
+  </g>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-label="Bare-metal engineering stack: Silicon and ISA, Memory and Codecs, Zero-Dep Runtime, Shipped Systems">
+  <defs>
+    <pattern id="smallGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#151b23" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Seamless GitHub Dark background -->
+  <rect width="1200" height="236" fill="#0d1117"/>
+  <rect x="24" y="34" width="1152" height="184" fill="url(#smallGrid)"/>
+
+  <!-- Header label -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">
+    <rect x="24" y="11" width="7" height="7" fill="#ff5a26"/>
+    <text x="40" y="18" fill="#ff5a26" font-weight="700">SYSTEMS ARCHITECTURE // HARDWARE-TO-RUNTIME BUS</text>
+    <text x="1176" y="18" fill="#8b949e" text-anchor="end">ZERO-BLOAT ENGINEERING DISCIPLINE</text>
+  </g>
+
+  <!-- Continuous Ember Copper PCB Bus Trace -->
+  <line x1="24" y1="44" x2="1176" y2="44" stroke="#ff5a26" stroke-width="1.5"/>
+  <!-- Bus end pads -->
+  <rect x="24" y="40" width="8" height="8" fill="#ff5a26"/>
+  <rect x="1168" y="40" width="8" height="8" fill="#ff5a26"/>
+
+  <!-- Vertical drop traces into 4 modules (centers: 158, 452, 748, 1042) -->
+  <g stroke="#ff5a26" stroke-width="1.5">
+    <line x1="158" y1="44" x2="158" y2="66"/>
+    <line x1="452" y1="44" x2="452" y2="66"/>
+    <line x1="748" y1="44" x2="748" y2="66"/>
+    <line x1="1042" y1="44" x2="1042" y2="66"/>
+  </g>
+  <g fill="#0d1117" stroke="#ff5a26" stroke-width="2">
+    <circle cx="158" cy="44" r="4"/>
+    <circle cx="452" cy="44" r="4"/>
+    <circle cx="748" cy="44" r="4"/>
+    <circle cx="1042" cy="44" r="4"/>
+  </g>
+
+  <!-- MODULE 1: SILICON & ISA (x=24, w=268) -->
+  <g>
+    <rect x="24" y="66" width="268" height="148" fill="#10151c" stroke="#30363d" stroke-width="1"/>
+    <rect x="138" y="65" width="40" height="3" fill="#ff5a26"/>
+    <text x="42" y="94" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">SILICON &amp; ISA</text>
+    <line x1="42" y1="106" x2="274" y2="106" stroke="#21262d" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#c9d1d9">
+      <text x="42" y="128"><tspan fill="#ff5a26">&gt;</tspan> CUDA C++ (SM 8.0+ / PTX)</text>
+      <text x="42" y="150"><tspan fill="#ff5a26">&gt;</tspan> __byte_perm + __dp4a</text>
+      <text x="42" y="172"><tspan fill="#ff5a26">&gt;</tspan> x86_64 VEX AVX-VNNI</text>
+      <text x="42" y="194"><tspan fill="#ff5a26">&gt;</tspan> Apple Silicon Metal</text>
+    </g>
+  </g>
+
+  <!-- MODULE 2: MEMORY & CODECS (x=318, w=268) -->
+  <g>
+    <rect x="318" y="66" width="268" height="148" fill="#10151c" stroke="#30363d" stroke-width="1"/>
+    <rect x="432" y="65" width="40" height="3" fill="#ff5a26"/>
+    <text x="336" y="94" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">MEMORY &amp; CODECS</text>
+    <line x1="336" y1="106" x2="568" y2="106" stroke="#21262d" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#c9d1d9">
+      <text x="336" y="128"><tspan fill="#ff5a26">&gt;</tspan> Zero-LUT 2+1b &amp; Q4</text>
+      <text x="336" y="150"><tspan fill="#ff5a26">&gt;</tspan> Shared 4096B RWHT seed</text>
+      <text x="336" y="172"><tspan fill="#ff5a26">&gt;</tspan> VRAM || DDR5 || O_DIRECT</text>
+      <text x="336" y="194"><tspan fill="#ff5a26">&gt;</tspan> K8V4 128K KV cache</text>
+    </g>
+  </g>
+
+  <!-- MODULE 3: ZERO-DEP RUNTIME (x=614, w=268) -->
+  <g>
+    <rect x="614" y="66" width="268" height="148" fill="#10151c" stroke="#30363d" stroke-width="1"/>
+    <rect x="728" y="65" width="40" height="3" fill="#ff5a26"/>
+    <text x="632" y="94" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">ZERO-DEP RUNTIME</text>
+    <line x1="632" y1="106" x2="864" y2="106" stroke="#21262d" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#c9d1d9">
+      <text x="632" y="128"><tspan fill="#ff5a26">&gt;</tspan> Rust std (0 crates)</text>
+      <text x="632" y="150"><tspan fill="#ff5a26">&gt;</tspan> O(1) WY DeltaNet rollback</text>
+      <text x="632" y="172"><tspan fill="#ff5a26">&gt;</tspan> Native MTP speculation</text>
+      <text x="632" y="194"><tspan fill="#ff5a26">&gt;</tspan> std::net HTTP/SSE tools</text>
+    </g>
+  </g>
+
+  <!-- MODULE 4: SHIPPED SYSTEMS (x=908, w=268) -->
+  <g>
+    <rect x="908" y="66" width="268" height="148" fill="#10151c" stroke="#30363d" stroke-width="1"/>
+    <rect x="1022" y="65" width="40" height="3" fill="#ff5a26"/>
+    <text x="926" y="94" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">SHIPPED SYSTEMS</text>
+    <line x1="926" y1="106" x2="1158" y2="106" stroke="#21262d" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#c9d1d9">
+      <text x="926" y="128"><tspan fill="#ff5a26">&gt;</tspan> FLACT MoE inference</text>
+      <text x="926" y="150"><tspan fill="#ff5a26">&gt;</tspan> Native Metal shaders</text>
+      <text x="926" y="172"><tspan fill="#ff5a26">&gt;</tspan> C++ / QML desktop apps</text>
+      <text x="926" y="194"><tspan fill="#ff5a26">&gt;</tspan> Local MCP &amp; RAG agents</text>
+    </g>
+  </g>
+</svg>
