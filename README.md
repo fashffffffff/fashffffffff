@@ -38,6 +38,7 @@ A zero-dependency sparse MoE inference engine and weight compiler (`92.7K` lines
 
 ### Open to Roles & GPU Compute Grants
 
+* **Portfolio & 1-Page Resumes:** [fashffffffff.github.io](https://fashffffffff.github.io) · [CV (EN PDF)](https://fashffffffff.github.io/cv/Dinar_CV_EN.pdf) · [CV (RU PDF)](https://fashffffffff.github.io/cv/Dinar_CV_RU.pdf)
 * **Engineering Roles:** AI Inference Infrastructure, GPU Kernel Engineering (`CUDA` / `Metal`), Rust Systems, and Performance Optimization (remote or Moscow).
 * **Open-Source GPU Compute Grants:** Currently expanding `FLACT` toward `v0.2.0` (pushing `Qwen4-35B-A3B` decode further, adding SM 8.0 / SM 9.0 / SM 12.0 tuned kernels, and running formal perplexity and LiveCodeBench evaluations). Open to H100 / A100 / RTX 5090 compute grants in exchange for reproducible benchmarks, prebuilt releases, and full provider attribution.
-* **Contact:** start a thread in [FLACT Discussions](https://github.com/fashffffffff/flact/discussions) or reach out via GitHub (`@fashffffffff`).
+* **Contact:** start a thread in [FLACT Discussions](https://github.com/fashffffffff/flact/discussions/1) or reach out via GitHub (`@fashffffffff`).
